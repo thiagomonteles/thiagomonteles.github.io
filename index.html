@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiago Monteles de Sousa | Dados, PLN e Fala</title>
+<meta name="description" content="Cientista de dados e pesquisador em PLN e fala. Mestrando em Ciência da Computação na UFG, com ingresso no doutorado previsto para 2027.">
+<style>
+:root{--bg:#0f1115;--card:#171a21;--text:#e6e8ec;--muted:#9aa3b2;--accent:#6ea8fe;--line:#262b36}
+@media (prefers-color-scheme: light){:root{--bg:#f7f8fa;--card:#fff;--text:#1b1f27;--muted:#5b6575;--accent:#1f5fd1;--line:#e3e6ec}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+main{max-width:860px;margin:0 auto;padding:40px 20px 80px}
+header{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+header img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--line)}
+h1{margin:0;font-size:2rem;line-height:1.2}
+.role{color:var(--muted);margin:4px 0 12px}
+.links{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:.95rem}
+.btn{display:inline-block;margin-top:14px;padding:8px 16px;border:1px solid var(--accent);border-radius:8px}
+section{margin-top:44px}
+h2{font-size:1.15rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:6px}
+.item{margin:18px 0}
+.item .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.item h3{margin:0;font-size:1.02rem}
+.date{color:var(--muted);font-size:.92rem;white-space:nowrap}
+.org{color:var(--muted);font-size:.95rem}
+ul{margin:6px 0 0;padding-left:20px}li{margin:3px 0}
+.tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--muted);margin-left:6px;vertical-align:middle}
+.now{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 18px}
+.pub{margin:12px 0}.pub .meta{color:var(--muted);font-size:.92rem}
+footer{margin-top:60px;color:var(--muted);font-size:.85rem}
+@media print{body{background:#fff;color:#000}a{color:#000}.btn{display:none}}
+.switch{position:fixed;top:14px;right:14px;display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card);z-index:9}.switch button{border:0;background:none;color:var(--muted);padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer}.switch button.on{background:var(--accent);color:#fff}[hidden]{display:none!important}@media print{.switch{display:none}}
+.sk{display:flex;gap:14px;margin:10px 0;align-items:baseline}.skt{flex:0 0 190px;color:var(--muted);font-size:.9rem}.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:2px 11px;font-size:.85rem}@media(max-width:600px){.sk{flex-direction:column;gap:4px}.skt{flex:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="switch"><button id="b-pt" onclick="setLang('pt')">PT</button><button id="b-en" onclick="setLang('en')">EN</button></div>
+
+<div class="lang" id="pt">
+<header>
+  <img src="foto.jpg" alt="Foto de Thiago Monteles de Sousa">
+  <div>
+    <h1>Thiago Monteles de Sousa</h1>
+    <p class="role">Cientista de dados e pesquisador em PLN e fala &middot; Goiânia, GO<span class="age" data-pt=" &middot; {n} anos" data-en=""></span></p>
+    <div class="links">
+      <a href="mailto:thiagomontelesofc@gmail.com">thiagomontelesofc@gmail.com</a>
+      <a href="tel:+5562991938719">(62) 99193-8719</a>
+      <a href="https://github.com/thiagomonteles">GitHub</a>
+      <a href="https://www.linkedin.com/in/thiagomonteles/">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=l6c3DRoAAAAJ&hl=pt-BR">Google Scholar</a>
+    </div>
+    <a class="btn" href="CV-Thiago-Monteles.pdf">Baixar CV em PDF</a>
+  </div>
+</header>
+
+<section>
+  <h2>Resumo</h2>
+  <p>Mestrando em Ciência da Computação (IA, Processamento de Linguagem Natural) pela UFG e aprovado no doutorado em Ciência da Computação na mesma instituição, na linha de Sistemas Inteligentes. Atuo com dados e inteligência artificial desde 2019: PLN, detecção de anomalias em dados financeiros e modelos de linguagem e fala para o português brasileiro. Hoje lidero projetos de ciência de dados no Governo de Goiás e pesquiso conversão grafema-fonema com variação dialetal.</p>
+</section>
+
+<section>
+  <h2>Habilidades e ferramentas</h2>
+  <div class="sk"><div class="skt">Linguagens e infraestrutura</div><div class="chips"><span>Python</span><span>SQL</span><span>C/C++</span><span>PySpark / Apache Spark</span><span>Docker</span><span>Streamlit</span></div></div>
+  <div class="sk"><div class="skt">Formatos e dados</div><div class="chips"><span>Apache Parquet</span><span>HDF5</span><span>WebDataset</span><span>ETL</span></div></div>
+  <div class="sk"><div class="skt">Aprendizado de máquina</div><div class="chips"><span>PyTorch</span><span>Transformers / Hugging Face</span><span>scikit-learn</span><span>SentenceTransformers</span><span>CUDA</span><span>XGBoost</span></div></div>
+  <div class="sk"><div class="skt">PLN</div><div class="chips"><span>SpaCy</span><span>NLTK</span><span>BERT</span><span>LSTM / Seq2Seq</span><span>ByT5</span><span>Análise de sentimentos (PMI, Naive Bayes, SVM)</span></div></div>
+  <div class="sk"><div class="skt">Fala e fonética</div><div class="chips"><span>G2P</span><span>Transcrição fonética em IPA</span><span>StyleTTS</span><span>VITS</span><span>Construção de datasets linguísticos</span></div></div>
+  <div class="sk"><div class="skt">IA generativa</div><div class="chips"><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Docling</span></div></div>
+  <div class="sk"><div class="skt">Detecção de anomalias e estatística</div><div class="chips"><span>PyOD</span><span>Z-score, MAD, Mahalanobis</span><span>Isolation Forest, HBOS, KNN</span><span>SUOD</span><span>PCA e análise fatorial</span></div></div>
+  <div class="sk"><div class="skt">Gestão e pesquisa</div><div class="chips"><span>Coordenação de projetos de dados</span><span>Auditoria de folha de pagamento</span><span>Pesquisa aplicada no setor público</span><span>Escrita científica</span></div></div>
+</section>
+
+<section>
+  <h2>Em andamento</h2>
+  <div class="now">
+    <div class="item">
+      <div class="top"><h3>Defesa do mestrado</h3><span class="date">janeiro de 2027</span></div>
+      <div class="org">UFG &middot; Dissertação: &ldquo;A família BIPA: modelos neurais de conversão grafema-fonema do português brasileiro com variação dialetal em IPA&rdquo;</div>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Início do doutorado</h3><span class="date">março de 2027</span></div>
+      <div class="org">UFG &middot; Ciência da Computação, Sistemas Inteligentes &middot; Tema: BIPA Tokenizer BERT, tokenização em nível de fonema para o português brasileiro com variação dialetal</div>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Artigo em preparação<span class="tag">em andamento</span></h3></div>
+      <div class="org">Avaliação de modelos G2P para o português brasileiro (família BIPA-G2P)</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Experiência profissional</h2>
+
+  <div class="item">
+    <div class="top"><h3>Líder de Área e Projetos, Cientista de Dados</h3><span class="date">nov. 2023 &ndash; atual</span></div>
+    <div class="org">Secretaria de Estado da Administração (SEAD), Governo de Goiás &middot; Coordenação na GEIIP</div>
+    <ul>
+      <li>Pipelines de PLN aplicados a leis para auditoria automatizada de registros e pagamentos.</li>
+      <li>Modelos de machine learning para detecção de anomalias em folhas de pagamento.</li>
+      <li>Coordenação de projetos de ciência de dados no setor público.</li>
+      <li>Duas publicações no CONSAD, principal congresso de gestão pública do país.</li>
+    </ul>
+    <div class="org">LangChain, LangGraph, PyOD, PySpark, Streamlit, Docling, SpaCy, NLTK, SentenceTransformers</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><h3>AI Engineer</h3><span class="date">jul. 2025 &ndash; atual</span></div>
+    <div class="org">Centro de Excelência em Inteligência Artificial (CEIA), UFG, em parceria com a FAPEG</div>
+    <ul>
+      <li>Pipeline de text-to-speech para documentos oficiais no site da FAPEG, com foco em acessibilidade.</li>
+      <li>Criação do dataset BIPA, com mais de 350 mil trios de palavra, dialeto e representação fonética.</li>
+      <li>Modelos de conversão grafema-fonema (G2P) multidialetais.</li>
+      <li>Adaptação de StyleTTS e VITS para uso com os fonemas do BIPA-G2P.</li>
+      <li>Artigo publicado no PROPOR 2026.</li>
+    </ul>
+    <div class="org">PyTorch, Transformers</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><h3>Pesquisador Visitante, NLP Research</h3><span class="date">2022 &ndash; 2024</span></div>
+    <div class="org">H.IAAC, Universidade Estadual de Campinas (UNICAMP)</div>
+    <ul>
+      <li>Experimentos com modelos sequenciais (LSTM, Seq2Seq) e encoders (BERT e variações) para o português.</li>
+      <li>Contribuição no CAPIVARA, abordagem de baixo custo para CLIP multilíngue em línguas de poucos recursos.</li>
+      <li>Testes de desempenho de WebDataset, HDF5 e Apache Parquet no treinamento de modelos.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="top"><h3>Iniciação científica e TCC, NLP Research</h3><span class="date">ago. 2020 &ndash; set. 2023</span></div>
+    <div class="org">Universidade Federal de Goiás (UFG)</div>
+    <ul>
+      <li>Léxico específico do mercado financeiro brasileiro e expansão lexical com PMI e Naive Bayes, validada com SVM em análise de sentimentos de tweets.</li>
+      <li>Prêmio de 2º melhor TCC do Instituto de Informática da UFG (2023.1).</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Formação</h2>
+  <div class="item">
+    <div class="top"><h3>Doutorado em Ciência da Computação, Sistemas Inteligentes<span class="tag">aprovado</span></h3><span class="date">início em 2027</span></div>
+    <div class="org">Universidade Federal de Goiás (UFG)</div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>Mestrado em Ciência da Computação, IA e PLN</h3><span class="date">2025 &ndash; 2026</span></div>
+    <div class="org">Universidade Federal de Goiás (UFG) &middot; Defesa prevista para janeiro de 2027</div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>Bacharelado em Ciência da Computação</h3><span class="date">2018 &ndash; 2023</span></div>
+    <div class="org">Universidade Federal de Goiás (UFG)</div>
+  </div>
+</section>
+
+<section>
+  <h2>Publicações</h2>
+  <p class="org">Lista completa e citações no <a href="https://scholar.google.com/citations?user=l6c3DRoAAAAJ&hl=pt-BR">Google Scholar</a>.</p>
+
+  <div class="pub"><strong>BIPA: Brazilian Portuguese Phonetic Dataset With Dialectal Variations In IPA Standard</strong>
+    <div class="meta">T. M. de Sousa, L. R. Gris, N. F. F. da Silva &middot; PROPOR 2026, pp. 478&ndash;487 &middot; <a href="https://aclanthology.org/2026.propor-1.47/">ACL Anthology</a> &middot; <a href="https://huggingface.co/datasets/thiagomonteles/BIPA">Dataset</a> &middot; <a href="https://huggingface.co/thiagomonteles/BIPA_g2p_Multidialect_Byt5">Modelo G2P</a></div></div>
+
+  <div class="pub"><strong>Avaliação Empírica de Confiabilidade na Recuperação de Informações Normativas (RAG) no Domínio do Setor Público Utilizando Técnicas de Modelos de IA Generativa</strong>
+    <div class="meta">CONSAD</div></div>
+
+  <div class="pub"><strong>Da análise manual à inteligência artificial: uma abordagem para detecção de anomalias em folhas de pagamento do setor público</strong>
+    <div class="meta">T. M. de Sousa, R. L. Passarinho, L. Q. Lima, C. J. Peixoto &middot; XIV Congresso CONSAD de Gestão Pública, 2025 &middot; <a href="https://static.even3.com/anais/1240803.pdf?v=638977044492300383">PDF</a></div></div>
+
+  <div class="pub"><strong>Expansão automática de léxico para Análise de Sentimentos de textos no domínio do Mercado Financeiro Brasileiro</strong>
+    <div class="meta">T. M. de Sousa, D. S. A. Fernandes, K. C. Silva, M. G. C. Fernandes &middot; Revista Tecnia 10 (Dossiê), 2025 &middot; <a href="https://periodicos.ifg.edu.br/tecnia/article/view/1667">Artigo</a> &middot; <a href="https://doi.org/10.56762/tecnia.v10i2.1667">DOI</a></div></div>
+
+  <div class="pub"><strong>Systematic Review of Portfolio Optimization in the Brazilian Financial Market: Integrating News and Fundamental Indicators with Deep Reinforcement Learning</strong>
+    <div class="meta">K. C. Silva, D. Fernandes, M. Fernandes, F. Soares, T. M. Sousa &middot; International Conference on Computational Science and Computational Intelligence, 2024 &middot; <a href="https://link.springer.com/10.1007/978-3-031-94940-1_2">Springer</a></div></div>
+
+  <div class="pub"><strong>Análise de indicadores determinantes em parâmetros de qualidade de água do reservatório João Leite, Goiás</strong>
+    <div class="meta">ENMC, 2024 &middot; <a href="https://www.even3.com.br/anais/xxvi-encontro-nacional-de-modelagem-computacional-xiv-encontro-de-ciencia-e-tecnologia-dos-materiais-338941/705335-analise-de-indicadores-determinantes-em-parametros-de-qualidade-de-agua-do-reservatorio-joao-leite-goias/">Artigo</a></div></div>
+
+  <div class="pub"><strong>CAPIVARA: Cost-efficient approach for improving multilingual CLIP performance on low-resource languages</strong>
+    <div class="meta">G. O. dos Santos, D. A. B. Moreira, A. I. Ferreira, J. Silva, L. Pereira, P. Bueno, ... T. M. Sousa, ... &middot; 3rd Workshop on Multi-lingual Representation Learning, 2023 &middot; <a href="https://arxiv.org/abs/2310.13683">arXiv:2310.13683</a></div></div>
+
+  <div class="pub"><strong>Expansão automática de léxico para Análise de Sentimentos de Twitter no domínio do Mercado Financeiro Brasileiro</strong>
+    <div class="meta">T. M. de Sousa, D. S. A. Fernandes &middot; ERI-GO, 2023 &middot; <a href="https://sol.sbc.org.br/index.php/erigo/article/view/27246">SBC OpenLib</a></div></div>
+
+  <div class="pub"><strong>Avaliação estatística dos fatores cruciais nos parâmetros de qualidade da água no reservatório João Leite, Goiás</strong>
+    <div class="meta">T. M. de Sousa, A. B. de Moraes, W. A. da Fonseca Zang, R. C. B. da Fonseca &middot; ERI-GO, 2023 &middot; <a href="https://sol.sbc.org.br/index.php/erigo/article/view/27259">SBC OpenLib</a> &middot; <a href="https://doi.org/10.5753/erigo.2023.237318">DOI</a></div></div>
+</section>
+
+<section>
+  <h2>Certificados</h2>
+  <ul>
+    <li>Natural Language Processing with Attention Models, Coursera / DeepLearning.AI (2025)</li>
+    <li>Fundamentals of Accelerated Computing with CUDA C/C++, NVIDIA (2023)</li>
+    <li>Sequence Models, Coursera / DeepLearning.AI (2022)</li>
+  </ul>
+</section>
+
+<footer>Atualizado em dezembro de 2026.</footer>
+</div>
+<div class="lang" id="en" hidden>
+<header>
+  <img src="foto.jpg" alt="Foto de Thiago Monteles de Sousa">
+  <div>
+    <h1>Thiago Monteles de Sousa</h1>
+    <p class="role">Data scientist and NLP and speech researcher &middot; Goiânia, Brazil<span class="age" data-pt=" &middot; {n} anos" data-en=" &middot; {n} years old"></span></p>
+    <div class="links">
+      <a href="mailto:thiagomontelesofc@gmail.com">thiagomontelesofc@gmail.com</a>
+      <a href="tel:+5562991938719">(62) 99193-8719</a>
+      <a href="https://github.com/thiagomonteles">GitHub</a>
+      <a href="https://www.linkedin.com/in/thiagomonteles/">LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=l6c3DRoAAAAJ&hl=pt-BR">Google Scholar</a>
+    </div>
+    <a class="btn" href="CV-Thiago-Monteles-EN.pdf">Download CV (PDF)</a>
+  </div>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p>M.Sc. candidate in Computer Science (AI, Natural Language Processing) at UFG, admitted to the Ph.D. program in Computer Science at the same university, in Intelligent Systems. I have worked with data and AI since 2019: NLP, anomaly detection in financial data, and language and speech models for Brazilian Portuguese. I currently lead data science projects in the Goiás State Government and research grapheme-to-phoneme conversion with dialectal variation.</p>
+</section>
+
+<section>
+  <h2>Skills and tools</h2>
+  <div class="sk"><div class="skt">Languages and infrastructure</div><div class="chips"><span>Python</span><span>SQL</span><span>C/C++</span><span>PySpark / Apache Spark</span><span>Docker</span><span>Streamlit</span></div></div>
+  <div class="sk"><div class="skt">Data formats</div><div class="chips"><span>Apache Parquet</span><span>HDF5</span><span>WebDataset</span><span>ETL</span></div></div>
+  <div class="sk"><div class="skt">Machine learning</div><div class="chips"><span>PyTorch</span><span>Transformers / Hugging Face</span><span>scikit-learn</span><span>SentenceTransformers</span><span>CUDA</span><span>XGBoost</span></div></div>
+  <div class="sk"><div class="skt">NLP</div><div class="chips"><span>SpaCy</span><span>NLTK</span><span>BERT</span><span>LSTM / Seq2Seq</span><span>ByT5</span><span>Sentiment analysis (PMI, Naive Bayes, SVM)</span></div></div>
+  <div class="sk"><div class="skt">Speech and phonetics</div><div class="chips"><span>G2P</span><span>IPA phonetic transcription</span><span>StyleTTS</span><span>VITS</span><span>Linguistic dataset construction</span></div></div>
+  <div class="sk"><div class="skt">Generative AI</div><div class="chips"><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Docling</span></div></div>
+  <div class="sk"><div class="skt">Anomaly detection and statistics</div><div class="chips"><span>PyOD</span><span>Z-score, MAD, Mahalanobis</span><span>Isolation Forest, HBOS, KNN</span><span>SUOD</span><span>PCA and factor analysis</span></div></div>
+  <div class="sk"><div class="skt">Management and research</div><div class="chips"><span>Data project coordination</span><span>Payroll auditing</span><span>Applied public-sector research</span><span>Scientific writing</span></div></div>
+</section>
+
+<section>
+  <h2>In progress</h2>
+  <div class="now">
+    <div class="item">
+      <div class="top"><h3>M.Sc. defense</h3><span class="date">January 2027</span></div>
+      <div class="org">UFG &middot; Dissertation: &ldquo;The BIPA Family: Neural Models for Grapheme-to-Phoneme Conversion of Brazilian Portuguese with Dialectal Variation in IPA&rdquo;</div>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Ph.D. start</h3><span class="date">March 2027</span></div>
+      <div class="org">UFG &middot; Computer Science, Intelligent Systems &middot; Topic: BIPA Tokenizer BERT, phoneme-level tokenization for Brazilian Portuguese with dialectal variation</div>
+    </div>
+    <div class="item">
+      <div class="top"><h3>Paper in preparation<span class="tag">in progress</span></h3></div>
+      <div class="org">Evaluation of G2P models for Brazilian Portuguese (BIPA-G2P family)</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Professional experience</h2>
+
+  <div class="item">
+    <div class="top"><h3>Area and Project Lead, Data Scientist</h3><span class="date">Nov 2023 &ndash; present</span></div>
+    <div class="org">State Secretariat of Administration (SEAD), Government of Goiás &middot; Coordinator at GEIIP</div>
+    <ul>
+      <li>NLP pipelines applied to legislation for automated auditing of records and payments.</li>
+      <li>Machine learning models for anomaly detection in payroll data.</li>
+      <li>Coordination of data science projects in the public sector.</li>
+      <li>Two papers at CONSAD, the main Brazilian public administration conference.</li>
+    </ul>
+    <div class="org">LangChain, LangGraph, PyOD, PySpark, Streamlit, Docling, SpaCy, NLTK, SentenceTransformers</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><h3>AI Engineer</h3><span class="date">Jul 2025 &ndash; present</span></div>
+    <div class="org">Center of Excellence in Artificial Intelligence (CEIA), UFG, in partnership with FAPEG</div>
+    <ul>
+      <li>Text-to-speech pipeline for official documents on the FAPEG website, focused on accessibility.</li>
+      <li>Created the BIPA dataset, with more than 350,000 word, dialect and phonetic representation entries.</li>
+      <li>Multi-dialect grapheme-to-phoneme (G2P) models.</li>
+      <li>Adapted StyleTTS and VITS to work with BIPA-G2P phonemes.</li>
+      <li>Paper published at PROPOR 2026.</li>
+    </ul>
+    <div class="org">PyTorch, Transformers</div>
+  </div>
+
+  <div class="item">
+    <div class="top"><h3>Visiting Researcher, NLP</h3><span class="date">2022 &ndash; 2024</span></div>
+    <div class="org">H.IAAC, Universidade Estadual de Campinas (UNICAMP)</div>
+    <ul>
+      <li>Experiments with sequence models (LSTM, Seq2Seq) and encoders (BERT and variants) for Portuguese.</li>
+      <li>Contributed to CAPIVARA, a cost-efficient multilingual CLIP approach for low-resource languages.</li>
+      <li>Benchmarked WebDataset, HDF5 and Apache Parquet to optimize model training.</li>
+    </ul>
+  </div>
+
+  <div class="item">
+    <div class="top"><h3>Undergraduate research and thesis, NLP</h3><span class="date">Aug 2020 &ndash; Sep 2023</span></div>
+    <div class="org">Universidade Federal de Goiás (UFG)</div>
+    <ul>
+      <li>Domain lexicon for the Brazilian financial market and lexical expansion with PMI and Naive Bayes, validated with SVM on tweet sentiment analysis.</li>
+      <li>2nd best undergraduate thesis award, UFG Institute of Informatics (2023.1).</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="item">
+    <div class="top"><h3>Ph.D. in Computer Science, Intelligent Systems<span class="tag">admitted</span></h3><span class="date">starting 2027</span></div>
+    <div class="org">Universidade Federal de Goiás (UFG)</div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>M.Sc. in Computer Science, AI and NLP</h3><span class="date">2025 &ndash; 2026</span></div>
+    <div class="org">Universidade Federal de Goiás (UFG) &middot; Defense expected in January 2027</div>
+  </div>
+  <div class="item">
+    <div class="top"><h3>B.Sc. in Computer Science</h3><span class="date">2018 &ndash; 2023</span></div>
+    <div class="org">Universidade Federal de Goiás (UFG)</div>
+  </div>
+</section>
+
+<section>
+  <h2>Publications</h2>
+  <p class="org">Full list and citations on <a href="https://scholar.google.com/citations?user=l6c3DRoAAAAJ&hl=pt-BR">Google Scholar</a>.</p>
+
+  <div class="pub"><strong>BIPA: Brazilian Portuguese Phonetic Dataset With Dialectal Variations In IPA Standard</strong>
+    <div class="meta">T. M. de Sousa, L. R. Gris, N. F. F. da Silva &middot; PROPOR 2026, pp. 478&ndash;487 &middot; <a href="https://aclanthology.org/2026.propor-1.47/">ACL Anthology</a> &middot; <a href="https://huggingface.co/datasets/thiagomonteles/BIPA">Dataset</a> &middot; <a href="https://huggingface.co/thiagomonteles/BIPA_g2p_Multidialect_Byt5">G2P model</a></div></div>
+
+  <div class="pub"><strong>Avaliação Empírica de Confiabilidade na Recuperação de Informações Normativas (RAG) no Domínio do Setor Público Utilizando Técnicas de Modelos de IA Generativa</strong>
+    <div class="meta">CONSAD</div></div>
+
+  <div class="pub"><strong>Da análise manual à inteligência artificial: uma abordagem para detecção de anomalias em folhas de pagamento do setor público</strong>
+    <div class="meta">T. M. de Sousa, R. L. Passarinho, L. Q. Lima, C. J. Peixoto &middot; XIV Congresso CONSAD de Gestão Pública, 2025 &middot; <a href="https://static.even3.com/anais/1240803.pdf?v=638977044492300383">PDF</a></div></div>
+
+  <div class="pub"><strong>Expansão automática de léxico para Análise de Sentimentos de textos no domínio do Mercado Financeiro Brasileiro</strong>
+    <div class="meta">T. M. de Sousa, D. S. A. Fernandes, K. C. Silva, M. G. C. Fernandes &middot; Revista Tecnia 10 (Dossiê), 2025 &middot; <a href="https://periodicos.ifg.edu.br/tecnia/article/view/1667">Article</a> &middot; <a href="https://doi.org/10.56762/tecnia.v10i2.1667">DOI</a></div></div>
+
+  <div class="pub"><strong>Systematic Review of Portfolio Optimization in the Brazilian Financial Market: Integrating News and Fundamental Indicators with Deep Reinforcement Learning</strong>
+    <div class="meta">K. C. Silva, D. Fernandes, M. Fernandes, F. Soares, T. M. Sousa &middot; International Conference on Computational Science and Computational Intelligence, 2024 &middot; <a href="https://link.springer.com/10.1007/978-3-031-94940-1_2">Springer</a></div></div>
+
+  <div class="pub"><strong>Análise de indicadores determinantes em parâmetros de qualidade de água do reservatório João Leite, Goiás</strong>
+    <div class="meta">ENMC, 2024 &middot; <a href="https://www.even3.com.br/anais/xxvi-encontro-nacional-de-modelagem-computacional-xiv-encontro-de-ciencia-e-tecnologia-dos-materiais-338941/705335-analise-de-indicadores-determinantes-em-parametros-de-qualidade-de-agua-do-reservatorio-joao-leite-goias/">Article</a></div></div>
+
+  <div class="pub"><strong>CAPIVARA: Cost-efficient approach for improving multilingual CLIP performance on low-resource languages</strong>
+    <div class="meta">G. O. dos Santos, D. A. B. Moreira, A. I. Ferreira, J. Silva, L. Pereira, P. Bueno, ... T. M. Sousa, ... &middot; 3rd Workshop on Multi-lingual Representation Learning, 2023 &middot; <a href="https://arxiv.org/abs/2310.13683">arXiv:2310.13683</a></div></div>
+
+  <div class="pub"><strong>Expansão automática de léxico para Análise de Sentimentos de Twitter no domínio do Mercado Financeiro Brasileiro</strong>
+    <div class="meta">T. M. de Sousa, D. S. A. Fernandes &middot; ERI-GO, 2023 &middot; <a href="https://sol.sbc.org.br/index.php/erigo/article/view/27246">SBC OpenLib</a></div></div>
+
+  <div class="pub"><strong>Avaliação estatística dos fatores cruciais nos parâmetros de qualidade da água no reservatório João Leite, Goiás</strong>
+    <div class="meta">T. M. de Sousa, A. B. de Moraes, W. A. da Fonseca Zang, R. C. B. da Fonseca &middot; ERI-GO, 2023 &middot; <a href="https://sol.sbc.org.br/index.php/erigo/article/view/27259">SBC OpenLib</a> &middot; <a href="https://doi.org/10.5753/erigo.2023.237318">DOI</a></div></div>
+</section>
+
+<section>
+  <h2>Certifications</h2>
+  <ul>
+    <li>Natural Language Processing with Attention Models, Coursera / DeepLearning.AI (2025)</li>
+    <li>Fundamentals of Accelerated Computing with CUDA C/C++, NVIDIA (2023)</li>
+    <li>Sequence Models, Coursera / DeepLearning.AI (2022)</li>
+  </ul>
+</section>
+
+<footer>Updated December 2026.</footer>
+</div>
+</main>
+<script>
+// Data de nascimento (AAAA-MM-DD). Preencha para exibir a idade; deixe vazio para ocultar.
+const BIRTH = "";
+function age(){const b=new Date(BIRTH),t=new Date();let a=t.getFullYear()-b.getFullYear();const m=t.getMonth()-b.getMonth();if(m<0||(m===0&&t.getDate()<b.getDate()))a--;return a}
+function setLang(l){
+  document.documentElement.lang=l==="en"?"en":"pt-BR";
+  document.getElementById("pt").hidden=l!=="pt";document.getElementById("en").hidden=l!=="en";
+  document.getElementById("b-pt").classList.toggle("on",l==="pt");document.getElementById("b-en").classList.toggle("on",l==="en");
+  try{localStorage.setItem("lang",l)}catch(e){}
+  document.querySelectorAll(".age").forEach(e=>{e.textContent=BIRTH?e.dataset[l].replace("{n}",age()):""});
+}
+let saved=null;try{saved=localStorage.getItem("lang")}catch(e){}
+setLang(saved||((navigator.language||"pt").toLowerCase().startsWith("pt")?"pt":"en"));
+</script>
+</body>
+</html>
