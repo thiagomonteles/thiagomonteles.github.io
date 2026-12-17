@@ -69,7 +69,7 @@ footer{margin-top:60px;color:var(--muted);font-size:.85rem}
   <div class="sk"><div class="skt">Aprendizado de máquina</div><div class="chips"><span>PyTorch</span><span>Transformers / Hugging Face</span><span>scikit-learn</span><span>SentenceTransformers</span><span>CUDA</span><span>XGBoost</span></div></div>
   <div class="sk"><div class="skt">PLN</div><div class="chips"><span>SpaCy</span><span>NLTK</span><span>BERT</span><span>LSTM / Seq2Seq</span><span>ByT5</span><span>Análise de sentimentos (PMI, Naive Bayes, SVM)</span></div></div>
   <div class="sk"><div class="skt">Fala e fonética</div><div class="chips"><span>G2P</span><span>Transcrição fonética em IPA</span><span>StyleTTS</span><span>VITS</span><span>Construção de datasets linguísticos</span></div></div>
-  <div class="sk"><div class="skt">IA generativa</div><div class="chips"><span>LLM</span><span>SLM</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Docling</span><span>Agent harness</span></div></div>
+  <div class="sk"><div class="skt">IA generativa</div><div class="chips"><span>LLM</span><span>SLM</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Docling</span><span>Agent harness</span><span>Destilação de modelos</span><span>KV cache</span></div></div>
   <div class="sk"><div class="skt">Detecção de anomalias e estatística</div><div class="chips"><span>PyOD</span><span>Z-score, MAD, Mahalanobis</span><span>Isolation Forest, HBOS, KNN</span><span>SUOD</span><span>PCA e análise fatorial</span></div></div>
   <div class="sk"><div class="skt">Gestão e pesquisa</div><div class="chips"><span>Coordenação de projetos de dados</span><span>Auditoria de folha de pagamento</span><span>Pesquisa aplicada no setor público</span><span>Escrita científica</span></div></div>
 </section>
@@ -79,7 +79,7 @@ footer{margin-top:60px;color:var(--muted);font-size:.85rem}
   <div class="now">
     <div class="item">
       <div class="top"><h3>Defesa do mestrado</h3><span class="date">janeiro de 2027</span></div>
-      <div class="org">UFG &middot; Dissertação: &ldquo;A família BIPA: modelos neurais de conversão grafema-fonema do português brasileiro com variação dialetal em IPA&rdquo;</div>
+      <div class="org">UFG &middot; Dissertação: &ldquo;A família BIPA: modelos neurais de conversão grafema-fonema do português brasileiro com variação dialetal em IPA&rdquo; &middot; Otimização de inferência com destilação e KV cache</div>
     </div>
     <div class="item">
       <div class="top"><h3>Início do doutorado</h3><span class="date">março de 2027</span></div>
@@ -100,7 +100,7 @@ footer{margin-top:60px;color:var(--muted);font-size:.85rem}
     <div class="org">Secretaria de Estado da Administração (SEAD), Governo de Goiás &middot; Coordenação na GEIIP</div>
     <ul>
       <li>Pipelines de PLN aplicados a leis para auditoria automatizada de registros e pagamentos.</li>
-      <li>Criação de SLM (Small Language Model) para captura de metadados de normas legislativas.</li>
+      <li>Criação de SLM (Small Language Model) para captura de metadados de normas legislativas, com destilação de conhecimento e KV cache para ganho de desempenho de inferência.</li>
       <li>Modelos de machine learning para detecção de anomalias em folhas de pagamento.</li>
       <li>Coordenação de projetos de ciência de dados no setor público.</li>
       <li>Duas publicações no CONSAD, principal congresso de gestão pública do país.</li>
@@ -230,7 +230,7 @@ footer{margin-top:60px;color:var(--muted);font-size:.85rem}
   <div class="sk"><div class="skt">Machine learning</div><div class="chips"><span>PyTorch</span><span>Transformers / Hugging Face</span><span>scikit-learn</span><span>SentenceTransformers</span><span>CUDA</span><span>XGBoost</span></div></div>
   <div class="sk"><div class="skt">NLP</div><div class="chips"><span>SpaCy</span><span>NLTK</span><span>BERT</span><span>LSTM / Seq2Seq</span><span>ByT5</span><span>Sentiment analysis (PMI, Naive Bayes, SVM)</span></div></div>
   <div class="sk"><div class="skt">Speech and phonetics</div><div class="chips"><span>G2P</span><span>IPA phonetic transcription</span><span>StyleTTS</span><span>VITS</span><span>Linguistic dataset construction</span></div></div>
-  <div class="sk"><div class="skt">Generative AI</div><div class="chips"><span>LLM</span><span>SLM</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Docling</span><span>Agent harness</span></div></div>
+  <div class="sk"><div class="skt">Generative AI</div><div class="chips"><span>LLM</span><span>SLM</span><span>LangChain</span><span>LangGraph</span><span>RAG</span><span>Docling</span><span>Agent harness</span><span>Model distillation</span><span>KV cache</span></div></div>
   <div class="sk"><div class="skt">Anomaly detection and statistics</div><div class="chips"><span>PyOD</span><span>Z-score, MAD, Mahalanobis</span><span>Isolation Forest, HBOS, KNN</span><span>SUOD</span><span>PCA and factor analysis</span></div></div>
   <div class="sk"><div class="skt">Management and research</div><div class="chips"><span>Data project coordination</span><span>Payroll auditing</span><span>Applied public-sector research</span><span>Scientific writing</span></div></div>
 </section>
@@ -240,7 +240,7 @@ footer{margin-top:60px;color:var(--muted);font-size:.85rem}
   <div class="now">
     <div class="item">
       <div class="top"><h3>M.Sc. defense</h3><span class="date">January 2027</span></div>
-      <div class="org">UFG &middot; Dissertation: &ldquo;The BIPA Family: Neural Models for Grapheme-to-Phoneme Conversion of Brazilian Portuguese with Dialectal Variation in IPA&rdquo;</div>
+      <div class="org">UFG &middot; Dissertation: &ldquo;The BIPA Family: Neural Models for Grapheme-to-Phoneme Conversion of Brazilian Portuguese with Dialectal Variation in IPA&rdquo; &middot; Inference optimization with distillation and KV cache</div>
     </div>
     <div class="item">
       <div class="top"><h3>Ph.D. start</h3><span class="date">March 2027</span></div>
@@ -261,7 +261,7 @@ footer{margin-top:60px;color:var(--muted);font-size:.85rem}
     <div class="org">State Secretariat of Administration (SEAD), Government of Goiás &middot; Coordinator at GEIIP</div>
     <ul>
       <li>NLP pipelines applied to legislation for automated auditing of records and payments.</li>
-      <li>Built a small language model (SLM) to extract metadata from legislative norms.</li>
+      <li>Built a small language model (SLM) to extract metadata from legislative norms, using knowledge distillation and KV cache to improve inference performance.</li>
       <li>Machine learning models for anomaly detection in payroll data.</li>
       <li>Coordination of data science projects in the public sector.</li>
       <li>Two papers at CONSAD, the main Brazilian public administration conference.</li>
